@@ -1,0 +1,8 @@
+from pydantic import BaseModel
+
+class StudentCreate(BaseModel):
+    name: str
+    age: int
+    email: str
+    phone: str
+    course: str
